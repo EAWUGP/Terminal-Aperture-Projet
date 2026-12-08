@@ -93,3 +93,10 @@ text-align: center;
 font-family: "Courier New", monospace;
 font-size: 20px;
 }
+
+.ImagesFins {
+display: inline-block;
+border: none;
+max-width: 35%;
+max-height: 35%;
+}
